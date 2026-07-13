@@ -7,73 +7,73 @@
 ## Pages
 
 ### Home
-https://the-wee-munro-d30aeaf6.zappy5.app
+https://example.com
 Discover witchy handcrafted treasures at The Wee Munro. Shop protection spells, mystical crochet, resin art, and crystals infused with intention. Find your magic today.
 
 ### Craft Lore
-https://the-wee-munro-d30aeaf6.zappy5.app/craft-lore
+https://example.com/craft-lore
 Delve into the arcane stories and rituals woven into every piece. Explore the craft lore behind our protection packages, crochet, and resin art. Read the legends.
 
 ### Gallery
-https://the-wee-munro-d30aeaf6.zappy5.app/gallery
+https://example.com/gallery
 Feast your eyes on our gallery of enchanted creations. Browse spellbinding handmade resin art, crochet treasures, and vintage antiques. See the magic before you buy.
 
 ### About
-https://the-wee-munro-d30aeaf6.zappy5.app/about
+https://example.com/about
 Step into our witchy world. Learn about The Wee Munro&#39;s passion for crafting protection packages, resin art, and crochet with soul. Discover the maker&#39;s story.
 
 ### Contact
-https://the-wee-munro-d30aeaf6.zappy5.app/contact
+https://example.com/contact
 Ready to commission a bespoke magical item? Reach out for custom protection packages, crochet orders, or questions about our crystals and vintage antiques. We await your message.
 
 ### Products
-https://the-wee-munro-d30aeaf6.zappy5.app/products
+https://example.com/products
 Our Products - The Wee Munro
 
 ### Cart
-https://the-wee-munro-d30aeaf6.zappy5.app/cart
+https://example.com/cart
 Your Cart
 
 ### Checkout
-https://the-wee-munro-d30aeaf6.zappy5.app/checkout
+https://example.com/checkout
 Checkout
 
 ### Login
-https://the-wee-munro-d30aeaf6.zappy5.app/login
+https://example.com/login
 Customer Login
 
 ### Account
-https://the-wee-munro-d30aeaf6.zappy5.app/account
+https://example.com/account
 My Account
 
 ### Order Success
-https://the-wee-munro-d30aeaf6.zappy5.app/order-success
+https://example.com/order-success
 Thank you for your order
 
 ### Product Detail
-https://the-wee-munro-d30aeaf6.zappy5.app/product/:slug
+https://example.com/product/:slug
 Product Details - The Wee Munro
 
 ### Category
-https://the-wee-munro-d30aeaf6.zappy5.app/category/:slug
+https://example.com/category/:slug
 Products - The Wee Munro
 
 ### Thank You
-https://the-wee-munro-d30aeaf6.zappy5.app/thank-you
+https://example.com/thank-you
 The Wee Munro - Thank You
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://the-wee-munro-d30aeaf6.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://the-wee-munro-d30aeaf6.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://the-wee-munro-d30aeaf6.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -105,8 +105,8 @@ E-commerce / Handmade Crafts
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://the-wee-munro-d30aeaf6.zappy5.app/sitemap.xml
-- Robots: https://the-wee-munro-d30aeaf6.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://the-wee-munro-d30aeaf6.zappy5.app/llms-full.txt
-- Products (JSON): https://the-wee-munro-d30aeaf6.zappy5.app/products.json
-- Products (Google Merchant RSS): https://the-wee-munro-d30aeaf6.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
