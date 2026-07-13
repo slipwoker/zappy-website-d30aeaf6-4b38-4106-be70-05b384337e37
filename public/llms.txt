@@ -1,0 +1,112 @@
+# The Wee Munro — Generative Engine Optimization Map
+
+> The Wee Munro is a charming online shop with a mystical, witchy identity, offering handcrafted goods including crochet creations, spiritual protection packages, and resin art infused with occult and magical themes. The brand blends artisan craftsmanship with an enchanting, otherworldly aesthetic that appeals to lovers of witchcraft, mysticism, and unique handmade treasures. Every product carries a sense of magic and intentionality, making the store feel like a curated apothecary of handmade wonders.
+
+---
+
+## Pages
+
+### Home
+https://the-wee-munro-d30aeaf6.zappy5.app
+Discover witchy handcrafted treasures at The Wee Munro. Shop protection spells, mystical crochet, resin art, and crystals infused with intention. Find your magic today.
+
+### Craft Lore
+https://the-wee-munro-d30aeaf6.zappy5.app/craft-lore
+Delve into the arcane stories and rituals woven into every piece. Explore the craft lore behind our protection packages, crochet, and resin art. Read the legends.
+
+### Gallery
+https://the-wee-munro-d30aeaf6.zappy5.app/gallery
+Feast your eyes on our gallery of enchanted creations. Browse spellbinding handmade resin art, crochet treasures, and vintage antiques. See the magic before you buy.
+
+### About
+https://the-wee-munro-d30aeaf6.zappy5.app/about
+Step into our witchy world. Learn about The Wee Munro&#39;s passion for crafting protection packages, resin art, and crochet with soul. Discover the maker&#39;s story.
+
+### Contact
+https://the-wee-munro-d30aeaf6.zappy5.app/contact
+Ready to commission a bespoke magical item? Reach out for custom protection packages, crochet orders, or questions about our crystals and vintage antiques. We await your message.
+
+### Products
+https://the-wee-munro-d30aeaf6.zappy5.app/products
+Our Products - The Wee Munro
+
+### Cart
+https://the-wee-munro-d30aeaf6.zappy5.app/cart
+Your Cart
+
+### Checkout
+https://the-wee-munro-d30aeaf6.zappy5.app/checkout
+Checkout
+
+### Login
+https://the-wee-munro-d30aeaf6.zappy5.app/login
+Customer Login
+
+### Account
+https://the-wee-munro-d30aeaf6.zappy5.app/account
+My Account
+
+### Order Success
+https://the-wee-munro-d30aeaf6.zappy5.app/order-success
+Thank you for your order
+
+### Product Detail
+https://the-wee-munro-d30aeaf6.zappy5.app/product/:slug
+Product Details - The Wee Munro
+
+### Category
+https://the-wee-munro-d30aeaf6.zappy5.app/category/:slug
+Products - The Wee Munro
+
+### Thank You
+https://the-wee-munro-d30aeaf6.zappy5.app/thank-you
+The Wee Munro - Thank You
+
+## Legal & Policy
+
+### Privacy Policy
+https://the-wee-munro-d30aeaf6.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://the-wee-munro-d30aeaf6.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://the-wee-munro-d30aeaf6.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About The Wee Munro
+The Wee Munro is a charming online shop with a mystical, witchy identity, offering handcrafted goods including crochet creations, spiritual protection packages, and resin art infused with occult and magical themes. The brand blends artisan craftsmanship with an enchanting, otherworldly aesthetic that appeals to lovers of witchcraft, mysticism, and unique handmade treasures. Every product carries a sense of magic and intentionality, making the store feel like a curated apothecary of handmade wonders.
+
+## Target Audience
+- Crafty Moms
+- Home Decor Enthusiasts
+- Eco-Friendly Shoppers
+- Unique Gift Givers
+- Witchy
+- Crotchet
+- Resin handmade
+
+## Industry
+E-commerce / Handmade Crafts
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://the-wee-munro-d30aeaf6.zappy5.app/sitemap.xml
+- Robots: https://the-wee-munro-d30aeaf6.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://the-wee-munro-d30aeaf6.zappy5.app/llms-full.txt
+- Products (JSON): https://the-wee-munro-d30aeaf6.zappy5.app/products.json
+- Products (Google Merchant RSS): https://the-wee-munro-d30aeaf6.zappy5.app/product-feed.xml
